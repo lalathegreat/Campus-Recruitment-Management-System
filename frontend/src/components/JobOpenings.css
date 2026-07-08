@@ -1,0 +1,118 @@
+/* ── Job Openings Dashboard styles ────────────────────────────── */
+
+/* Jobs table */
+.jobs-table { width: 100%; border-collapse: collapse; }
+
+.jobs-table th {
+  background: #f8fafc;
+  padding: 0.65rem 0.9rem;
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.jobs-table th:hover { background: #f1f5f9; color: #2563EB; }
+
+.jobs-table td {
+  padding: 0.62rem 0.9rem;
+  font-size: 0.8rem;
+  color: var(--text-main);
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.jobs-table tr:hover td { background: #f8fafc; }
+
+/* Status pills */
+.pill {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+.pill-active   { background: #d1fae5; color: #065f46; }
+.pill-closing  { background: #fef3c7; color: #92400e; }
+.pill-draft    { background: #e0e7ff; color: #3730a3; }
+.pill-closed   { background: #fee2e2; color: #991b1b; }
+
+/* Location / skill progress bars */
+.loc-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+}
+.loc-bar-label { font-size: 0.78rem; font-weight: 600; width: 82px; flex-shrink: 0; color: var(--text-main); }
+.loc-bar-track { flex: 1; height: 7px; background: #e2e8f0; border-radius: 4px; overflow: hidden; }
+.loc-bar-fill  { height: 100%; border-radius: 4px; background: #2563EB; transition: width 0.8s cubic-bezier(.4,0,.2,1); }
+.loc-bar-val   { font-size: 0.73rem; font-weight: 700; color: var(--text-muted); width: 68px; text-align: right; flex-shrink: 0; }
+
+/* Skill bars (thinner, multiple colors) */
+.skill-bar-item { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.65rem; }
+.skill-bar-label { font-size: 0.77rem; font-weight: 600; width: 88px; flex-shrink: 0; }
+.skill-bar-track { flex: 1; height: 6px; background: #e2e8f0; border-radius: 3px; overflow: hidden; }
+.skill-bar-fill  { height: 100%; border-radius: 3px; transition: width 0.9s ease; }
+.skill-bar-val   { font-size: 0.72rem; font-weight: 700; color: var(--text-muted); width: 58px; text-align: right; flex-shrink: 0; }
+
+/* Company mini-card row */
+.company-mini-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+.company-mini-row:hover { background: #f8fafc; }
+
+/* Status summary cards */
+.status-summary-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+.status-summary-label { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.35rem; }
+.status-summary-value { font-size: 1.6rem; font-weight: 800; color: var(--text-main); line-height: 1; }
+.status-summary-pct   { font-size: 0.78rem; font-weight: 600; color: var(--text-muted); }
+
+/* AI insight row */
+.ai-job-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.ai-job-row:last-child { border-bottom: none; }
+.ai-job-icon { width: 26px; height: 26px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; flex-shrink: 0; }
+
+/* Navbar Post Job btn */
+.btn-post-job {
+  background: #6D28D9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+.btn-post-job:hover { background: #5b21b6; }

@@ -1,0 +1,359 @@
+/* Student Portal Premium SaaS Styling */
+
+.student-sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: #0F172A; /* Dark Navy */
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  color: #94a3b8;
+  border-right: 1px solid #1e293b;
+}
+
+.student-sidebar-logo {
+  height: var(--navbar-height);
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  border-bottom: 1px solid #1e293b;
+  gap: 0.75rem;
+}
+
+.student-sidebar-logo h2 {
+  font-size: 1.15rem;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.student-sidebar-logo h2 span {
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.student-sidebar-menu {
+  list-style: none;
+  padding: 1.25rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.student-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  color: #94a3b8;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-smooth);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.student-sidebar-link:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.student-sidebar-link.active {
+  background-color: #2563EB; /* Blue Primary */
+  color: #ffffff;
+}
+
+/* Student Sidebar Bottom Profile Box */
+.student-profile-card {
+  padding: 1rem;
+  border-top: 1px solid #1e293b;
+  background-color: #0b0f19;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.student-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #1e293b;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.8rem;
+  position: relative;
+}
+
+/* Sidebar Profile Completeness Box */
+.completeness-card {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 1px solid #334155;
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  margin: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: start;
+}
+
+.completeness-card h4 {
+  font-size: 0.8rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.completeness-card p {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  line-height: 1.3;
+}
+
+.completeness-card button {
+  width: 100%;
+  padding: 0.45rem;
+  border-radius: 6px;
+  background-color: #2563EB;
+  color: #ffffff;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.completeness-card button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Reusable Progress Bars */
+.progress-bar-container {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.progress-bar-fill.purple { background-color: #8b5cf6; }
+.progress-bar-fill.blue { background-color: #2563EB; }
+.progress-bar-fill.green { background-color: #10B981; }
+
+/* Student top navbar styling */
+.student-navbar {
+  height: var(--navbar-height);
+  position: fixed;
+  top: 0;
+  left: var(--sidebar-width);
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  z-index: 90;
+}
+
+.student-navbar-search {
+  display: flex;
+  align-items: center;
+  position: relative;
+  max-width: 400px;
+  width: 100%;
+}
+
+.student-navbar-search input {
+  width: 100%;
+  padding: 0.5rem 1rem 0.5rem 2.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  outline: none;
+  font-size: 0.85rem;
+  font-family: var(--font-body);
+}
+
+.student-navbar-search .search-icon {
+  position: absolute;
+  left: 0.75rem;
+  color: var(--text-muted);
+}
+
+.student-navbar-search .kbd-tag {
+  position: absolute;
+  right: 0.75rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: #f8fafc;
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+  color: #94a3b8;
+}
+
+/* Placement pathway indicator */
+.journey-pathway {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 1.5rem;
+  padding: 0 1rem;
+}
+
+.journey-pathway::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 30px;
+  right: 30px;
+  height: 2px;
+  background: #e2e8f0;
+  z-index: 0;
+}
+
+.journey-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.journey-step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: var(--transition-smooth);
+}
+
+.journey-step.completed .journey-step-circle {
+  background: #10B981; /* Emerald */
+  border-color: #10B981;
+  color: #ffffff;
+}
+
+.journey-step.active .journey-step-circle {
+  background: #eff6ff;
+  border-color: #2563EB;
+  color: #2563EB;
+}
+
+.journey-step-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.journey-step-sub {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+/* Radar skill container */
+.radar-card-wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Gradient Placement Drive Card Bottom Right */
+.gradient-drive-card {
+  background: linear-gradient(135deg, #1e3a8a 0%, #6d28d9 100%);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.gradient-drive-card::after {
+  content: '📅';
+  position: absolute;
+  right: -10px;
+  bottom: -15px;
+  font-size: 6.5rem;
+  opacity: 0.08;
+}
+
+.gradient-drive-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #bfdbfe;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.gradient-drive-company {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.gradient-drive-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: #e0e7ff;
+}
+
+.gradient-drive-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  width: 100%;
+  padding: 0.55rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-align: center;
+  margin-top: 1rem;
+  transition: var(--transition-smooth);
+}
+
+.gradient-drive-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}

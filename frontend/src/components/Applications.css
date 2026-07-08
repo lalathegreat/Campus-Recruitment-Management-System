@@ -1,0 +1,86 @@
+/* ── Applications Dashboard styles ─────────────────────────── */
+
+/* Table */
+.apps-table { width:100%; border-collapse:collapse; }
+.apps-table th {
+  background:#f8fafc; padding:0.6rem 0.85rem; text-align:left;
+  font-size:0.72rem; font-weight:700; color:var(--text-muted);
+  text-transform:uppercase; letter-spacing:.05em;
+  border-bottom:1px solid var(--border); cursor:pointer;
+  user-select:none; white-space:nowrap; position:sticky; top:0; z-index:1;
+}
+.apps-table th:hover { background:#f1f5f9; color:#2563EB; }
+.apps-table td {
+  padding:0.58rem 0.85rem; font-size:0.79rem;
+  color:var(--text-main); border-bottom:1px solid #f1f5f9; vertical-align:middle;
+}
+.apps-table tr:hover td { background:#f8fafc; }
+
+/* Status pills */
+.pill-shortlisted { background:#d1fae5; color:#065f46; padding:0.2rem 0.55rem; border-radius:20px; font-size:0.68rem; font-weight:700; }
+.pill-applied     { background:#dbeafe; color:#1e40af; padding:0.2rem 0.55rem; border-radius:20px; font-size:0.68rem; font-weight:700; }
+.pill-inprocess   { background:#fef3c7; color:#92400e; padding:0.2rem 0.55rem; border-radius:20px; font-size:0.68rem; font-weight:700; }
+.pill-selected    { background:#d1fae5; color:#065f46; padding:0.2rem 0.55rem; border-radius:20px; font-size:0.68rem; font-weight:700; }
+.pill-rejected    { background:#fee2e2; color:#991b1b; padding:0.2rem 0.55rem; border-radius:20px; font-size:0.68rem; font-weight:700; }
+
+/* Tabs */
+.tab-strip { display:flex; gap:0; border-bottom:2px solid #e2e8f0; margin-bottom:0; }
+.tab-btn {
+  padding:0.5rem 1rem; font-size:0.78rem; font-weight:600; cursor:pointer;
+  border:none; background:none; color:var(--text-muted);
+  border-bottom:2px solid transparent; margin-bottom:-2px; transition:0.15s;
+}
+.tab-btn.active { color:#2563EB; border-bottom-color:#2563EB; }
+.tab-btn:hover  { color:#2563EB; }
+
+/* Funnel */
+.funnel-bar {
+  display:flex; align-items:center; justify-content:center;
+  color:#fff; font-weight:700; font-size:0.88rem;
+  border-radius:4px; transition:all .4s ease;
+  cursor:pointer;
+}
+.funnel-bar:hover { filter:brightness(1.1); transform:scaleX(1.01); }
+
+/* Horizontal ranking bars */
+.rank-bar-item { display:flex; align-items:center; gap:0.65rem; margin-bottom:0.85rem; }
+.rank-bar-label { font-size:0.78rem; font-weight:600; width:130px; flex-shrink:0; }
+.rank-bar-track { flex:1; height:7px; background:#e2e8f0; border-radius:4px; overflow:hidden; }
+.rank-bar-fill  { height:100%; border-radius:4px; background:#2563EB; transition:width .8s cubic-bezier(.4,0,.2,1); }
+.rank-bar-val   { font-size:0.73rem; font-weight:700; color:var(--text-muted); width:38px; text-align:right; flex-shrink:0; }
+
+/* Source bars */
+.src-bar-item { display:flex; align-items:center; gap:0.65rem; margin-bottom:0.75rem; }
+.src-bar-label { font-size:0.77rem; font-weight:600; width:130px; flex-shrink:0; display:flex; align-items:center; gap:.4rem; }
+.src-bar-track { flex:1; height:6px; background:#e2e8f0; border-radius:3px; overflow:hidden; }
+.src-bar-fill  { height:100%; border-radius:3px; transition:width .8s ease; }
+.src-bar-val   { font-size:0.72rem; font-weight:700; color:var(--text-muted); width:70px; text-align:right; flex-shrink:0; }
+
+/* Company ranking row */
+.co-rank-row {
+  display:flex; align-items:center; gap:.75rem;
+  padding:.55rem .85rem; border-radius:8px; cursor:pointer; transition:background .15s;
+}
+.co-rank-row:hover { background:#f8fafc; }
+
+/* Quick stat strip */
+.quick-stat-card {
+  background:#fff; border:1px solid var(--border); border-radius:12px;
+  padding:1rem 1.25rem; box-shadow:var(--shadow-sm); text-align:center;
+}
+.quick-stat-label { font-size:0.72rem; color:var(--text-muted); font-weight:600; margin-bottom:.3rem; }
+.quick-stat-value { font-size:1.2rem; font-weight:800; color:var(--text-main); }
+
+/* AI insight row */
+.ai-ins-row { display:flex; align-items:flex-start; gap:.65rem; padding:.55rem 0; border-bottom:1px solid #f1f5f9; }
+.ai-ins-row:last-child { border-bottom:none; }
+.ai-ins-icon { width:26px; height:26px; border-radius:6px; display:flex; align-items:center; justifyContent:center; font-size:.8rem; flex-shrink:0; }
+
+/* Student avatar circle */
+.s-avatar { width:28px; height:28px; border-radius:50%; background:#2563EB; color:#fff; display:flex; align-items:center; justify-content:center; font-size:.72rem; font-weight:700; flex-shrink:0; }
+
+/* Filter / Export buttons */
+.btn-filter { background:#fff; border:1px solid var(--border); border-radius:8px; padding:.45rem .9rem; font-size:.8rem; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:.35rem; transition:.15s; }
+.btn-filter:hover { background:#f8fafc; }
+.btn-export { background:#2563EB; color:#fff; border:none; border-radius:8px; padding:.45rem .9rem; font-size:.8rem; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:.35rem; transition:.15s; }
+.btn-export:hover { background:#1d4ed8; }
