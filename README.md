@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TalentBridge AI - AI Placement & Recruitment Platform
 
 TalentBridge AI is a college placement and recruitment system that connects students, recruiters, company HR representatives, and placement officers. It features resume ATS analysis, skill gap tracking, and automated interview feedback synthesis.
@@ -140,3 +141,7 @@ The system utilizes a dual-engine architecture in `backend/utils/aiEngine.js`:
 - **Company HR (Google)**: `hr@google.com` | `password123`
 - **Recruiter (Microsoft)**: `recruiter@microsoft.com` | `password123`
 - **Student (John Doe)**: `john.doe@talentbridge.com` | `password123`
+=======
+# Campus-Recruitment-Management-System
+An enterprise AI-powered Placement &amp; Recruitment Platform built with React.js, Node.js, Express.js, and MySQL featuring student management, company recruitment, job openings, interviews, analytics, AI resume analysis, and intelligent hiring insights.
+>>>>>>> bb3ecefd460888ec3259c47adf059c0d7e914c2d
