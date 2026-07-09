@@ -1,0 +1,77 @@
+/* ── Reports Dashboard styles ─────────────────────────────── */
+
+/* Reports Table */
+.reports-table { width:100%; border-collapse:collapse; }
+.reports-table th {
+  background:#f8fafc; padding:.52rem .85rem; text-align:left;
+  font-size:.7rem; font-weight:700; color:var(--text-muted);
+  text-transform:uppercase; letter-spacing:.05em;
+  border-bottom:1px solid var(--border); white-space:nowrap;
+  position:sticky; top:0; z-index:1; cursor:pointer; user-select:none;
+}
+.reports-table th:hover { background:#f1f5f9; color:#2563EB; }
+.reports-table td {
+  padding:.48rem .85rem; font-size:.78rem;
+  color:var(--text-main); border-bottom:1px solid #f1f5f9; vertical-align:middle;
+}
+.reports-table tr:hover td { background:#f8fafc; }
+
+/* Format badge */
+.fmt-pdf   { background:#fee2e2; color:#991b1b; padding:.18rem .5rem; border-radius:5px; font-size:.67rem; font-weight:700; }
+.fmt-excel { background:#d1fae5; color:#065f46; padding:.18rem .5rem; border-radius:5px; font-size:.67rem; font-weight:700; }
+.fmt-csv   { background:#dbeafe; color:#1e40af; padding:.18rem .5rem; border-radius:5px; font-size:.67rem; font-weight:700; }
+.fmt-word  { background:#ede9fe; color:#4c1d95; padding:.18rem .5rem; border-radius:5px; font-size:.67rem; font-weight:700; }
+
+/* Report status */
+.rs-completed { background:#d1fae5; color:#065f46; padding:.18rem .55rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+.rs-pending   { background:#fef3c7; color:#92400e; padding:.18rem .55rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+.rs-failed    { background:#fee2e2; color:#991b1b; padding:.18rem .55rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+
+/* Scheduled status */
+.sched-active { background:#d1fae5; color:#065f46; padding:.18rem .5rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+.sched-paused { background:#fef3c7; color:#92400e; padding:.18rem .5rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+
+/* Ranking card */
+.rank-report-row {
+  display:flex; align-items:center; gap:.65rem; padding:.6rem .85rem;
+  border-radius:8px; cursor:pointer; transition:.15s;
+}
+.rank-report-row:hover { background:#f8fafc; }
+.rank-num { font-size:.9rem; font-weight:800; width:20px; flex-shrink:0; color:#6b7280; }
+
+/* Scheduled report card */
+.sched-card {
+  display:flex; align-items:center; gap:.65rem;
+  padding:.65rem .85rem; border-bottom:1px solid #f1f5f9;
+}
+.sched-card:last-child { border-bottom:none; }
+
+/* Quick action card */
+.quick-action-card {
+  display:flex; align-items:center; gap:.65rem;
+  padding:.65rem .85rem; background:#f8fafc; border:1px solid var(--border);
+  border-radius:10px; cursor:pointer; transition:.15s; margin-bottom:.55rem;
+}
+.quick-action-card:hover { background:#eff6ff; border-color:#bfdbfe; transform:translateY(-1px); }
+
+/* Data source row */
+.ds-row { display:flex; align-items:center; gap:.6rem; padding:.52rem 0; border-bottom:1px solid #f1f5f9; }
+.ds-row:last-child { border-bottom:none; }
+.ds-dot  { width:8px; height:8px; border-radius:'50%'; flex-shrink:0; }
+.ds-trk  { flex:1; height:5px; background:#e2e8f0; border-radius:3px; overflow:hidden; }
+.ds-fll  { height:100%; border-radius:3px; transition:width .8s ease; }
+
+/* AI insight item */
+.ai-rp-row { display:flex; align-items:flex-start; gap:.55rem; padding:.52rem 0; border-bottom:1px solid #f1f5f9; }
+.ai-rp-row:last-child { border-bottom:none; }
+.ai-rp-ic { width:22px; height:22px; border-radius:5px; display:flex; align-items:center; justify-content:center; font-size:.72rem; flex-shrink:0; }
+
+/* Buttons */
+.btn-create-report { background:#6D28D9; color:#fff; border:none; border-radius:8px; padding:.42rem .9rem; font-size:.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; gap:.35rem; white-space:nowrap; }
+.btn-create-report:hover { background:#5b21b6; }
+.btn-export-all    { background:#fff; border:1px solid var(--border); border-radius:8px; padding:.42rem .85rem; font-size:.8rem; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:.35rem; white-space:nowrap; }
+.btn-export-all:hover { background:#f8fafc; }
+
+/* Sparkline placeholder */
+.sparkline { height:30px; display:flex; align-items:flex-end; gap:2px; }
+.sparkline-bar { width:5px; background:#10B981; border-radius:1px; opacity:.7; }

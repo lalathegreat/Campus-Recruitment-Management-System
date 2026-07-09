@@ -1,0 +1,156 @@
+/* ── AI Assistant Dashboard styles ──────────────────────── */
+
+.ai-grid-main {
+  display: grid;
+  grid-template-columns: 8fr 4fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.ai-chat-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.ai-chat-header {
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ai-chat-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+.ai-bubble-ai {
+  display: flex;
+  gap: 0.75rem;
+  align-items: start;
+  max-width: 85%;
+}
+
+.ai-bubble-user {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  align-items: start;
+  align-self: flex-end;
+  max-width: 85%;
+}
+
+.ai-msg-content {
+  background: #f8fafc;
+  color: var(--text-main);
+  padding: 0.75rem 1rem;
+  border-radius: 0 12px 12px 12px;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.ai-bubble-user .ai-msg-content {
+  background: #6D28D9;
+  color: #fff;
+  border-radius: 12px 0 12px 12px;
+}
+
+.ai-avatar-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #ede9fe;
+  color: #6D28D9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.ai-bubble-user .ai-avatar-circle {
+  background: #dbeafe;
+  color: #2563EB;
+}
+
+/* Suggestion chips */
+.ai-suggestion-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-left: 2.2rem;
+}
+
+.ai-chip {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.71rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.ai-chip:hover {
+  background: #f8fafc;
+  color: #6D28D9;
+  border-color: #6D28D9;
+}
+
+/* Input bar */
+.ai-input-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  border-top: 1px solid var(--border);
+  background: #f8fafc;
+}
+
+.ai-input-field {
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 0.45rem 1rem;
+  font-size: 0.78rem;
+  background: #fff;
+  outline: none;
+}
+
+/* Tool list grid */
+.ai-tool-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.ai-tool-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+  cursor: pointer;
+  transition: 0.18s;
+  display: flex;
+  gap: 0.65rem;
+  align-items: start;
+}
+
+.ai-tool-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: #6D28D9;
+}

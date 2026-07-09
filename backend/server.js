@@ -10,6 +10,8 @@ const studentRoutes = require('./routes/studentRoutes');
 const companyRoutes = require('./routes/companyRoutes');
 const officerRoutes = require('./routes/officerRoutes');
 const adminRoutes = require('./routes/adminRoutes');
+const messagesRoutes = require('./routes/messagesRoutes');
+
 
 require('dotenv').config();
 
@@ -83,6 +85,8 @@ app.use('/api/students', studentRoutes);
 app.use('/api/company', companyRoutes);
 app.use('/api/officer', officerRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/messages', messagesRoutes);
+
 
 // Root test route
 app.get('/', (req, res) => {

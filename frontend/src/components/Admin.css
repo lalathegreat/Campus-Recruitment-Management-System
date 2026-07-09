@@ -1,0 +1,35 @@
+/* ── Admin Dashboard styles ─────────────────────────────── */
+
+.admin-grid-four-col {
+  display: grid;
+  grid-template-columns: 4fr 3fr 2.5fr 2.5fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.admin-grid-three-col {
+  display: grid;
+  grid-template-columns: 5.5fr 3.5fr 3fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Table styling */
+.admin-activity-table { width: 100%; border-collapse: collapse; }
+.admin-activity-table th {
+  background: #f8fafc; padding: 0.55rem 0.75rem; text-align: left;
+  font-size: 0.68rem; font-weight: 700; color: var(--text-muted);
+  text-transform: uppercase; border-bottom: 1px solid var(--border);
+}
+.admin-activity-table td { padding: 0.48rem 0.75rem; font-size: 0.76rem; border-bottom: 1px solid #f1f5f9; }
+.admin-activity-table tr:hover td { background: #f8fafc; }
+
+/* Status tags */
+.status-badge-healthy { background: #d1fae5; color: #10B981; font-weight: 700; font-size: 0.67rem; padding: 0.12rem 0.4rem; border-radius: 4px; }
+.role-badge-admin     { background: #ede9fe; color: #6D28D9; font-weight: 700; font-size: 0.65rem; padding: 0.1rem 0.35rem; border-radius: 4px; }
+.role-badge-tpo       { background: #dbeafe; color: #2563EB; font-weight: 700; font-size: 0.65rem; padding: 0.1rem 0.35rem; border-radius: 4px; }
+.role-badge-student   { background: #cffafe; color: #0891b2; font-weight: 700; font-size: 0.65rem; padding: 0.1rem 0.35rem; border-radius: 4px; }
+
+/* Dropdown */
+.btn-add-new-dropdown { background: #6D28D9; color: #fff; border: none; border-radius: 8px; padding: 0.42rem 0.9rem; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+.btn-add-new-dropdown:hover { background: #5b21b6; }

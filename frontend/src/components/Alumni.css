@@ -1,0 +1,53 @@
+/* ── Alumni Dashboard styles ────────────────────────────── */
+
+.alumni-grid-three-col {
+  display: grid;
+  grid-template-columns: 4.5fr 3.8fr 3.7fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.alumni-impact-strip {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  align-items: center;
+}
+
+.alumni-impact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 0.5rem;
+  border-right: 1px solid #f1f5f9;
+}
+.alumni-impact-item:last-child { border-right: none; }
+
+.alumni-table { width: 100%; border-collapse: collapse; }
+.alumni-table th {
+  background: #f8fafc; padding: 0.55rem 0.75rem; text-align: left;
+  font-size: 0.68rem; font-weight: 700; color: var(--text-muted);
+  text-transform: uppercase; border-bottom: 1px solid var(--border);
+}
+.alumni-table td { padding: 0.48rem 0.75rem; font-size: 0.76rem; border-bottom: 1px solid #f1f5f9; }
+.alumni-table tr:hover td { background: #f8fafc; }
+
+/* Timeline list row */
+.contrib-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.76rem;
+}
+.contrib-row:last-child { border-bottom: none; }
+
+/* Buttons */
+.btn-add-alumni { background: #6D28D9; color: #fff; border: none; border-radius: 8px; padding: 0.42rem 0.9rem; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+.btn-add-alumni:hover { background: #5b21b6; }

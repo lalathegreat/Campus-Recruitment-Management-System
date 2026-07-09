@@ -1,0 +1,93 @@
+/* ── Bookmarks Dashboard styles ──────────────────────────── */
+
+.bookmarks-grid-four-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.bookmarks-grid-three-col {
+  display: grid;
+  grid-template-columns: 5fr 3.5fr 3.5fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Card list rows */
+.bm-item-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.76rem;
+}
+.bm-item-row:last-child { border-bottom: none; }
+
+.bm-logo-box {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* Ribbon toggle */
+.ribbon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6D28D9;
+  font-size: 0.95rem;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease;
+}
+.ribbon-btn:hover {
+  transform: scale(1.15);
+}
+
+/* Data Table */
+.recent-view-table { width: 100%; border-collapse: collapse; }
+.recent-view-table th {
+  background: #f8fafc; padding: 0.52rem 0.75rem; text-align: left;
+  font-size: 0.67rem; font-weight: 700; color: var(--text-muted);
+  text-transform: uppercase; border-bottom: 1px solid var(--border);
+}
+.recent-view-table td { padding: 0.45rem 0.75rem; font-size: 0.76rem; border-bottom: 1px solid #f1f5f9; }
+.recent-view-table tr:hover td { background: #f8fafc; }
+
+/* Collections Folder */
+.folder-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.58rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.76rem;
+}
+.folder-row:last-child { border-bottom: none; }
+.folder-left { display: flex; align-items: center; gap: 0.65rem; }
+
+/* AI recommendation cards */
+.rec-bm-card {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.58rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.75rem;
+}
+.rec-bm-card:last-child { border-bottom: none; }
+
+/* Add Bookmark Button */
+.btn-add-bookmark { background: #6D28D9; color: #fff; border: none; border-radius: 8px; padding: 0.42rem 0.9rem; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+.btn-add-bookmark:hover { background: #5b21b6; }

@@ -1,0 +1,50 @@
+/* ── Assessments Dashboard styles ────────────────────────── */
+
+.assessments-grid-three-col {
+  display: grid;
+  grid-template-columns: 4.5fr 3fr 2.5fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.assessments-grid-three-col-equal {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.assessments-grid-four-col {
+  display: grid;
+  grid-template-columns: 2.5fr 3.5fr 2.5fr 3.5fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Assessment Table styling */
+.assess-table { width:100%; border-collapse:collapse; }
+.assess-table th {
+  background:#f8fafc; padding:.55rem .75rem; text-align:left;
+  font-size:.68rem; font-weight:700; color:var(--text-muted);
+  text-transform:uppercase; border-bottom:1px solid var(--border);
+}
+.assess-table td { padding:.48rem .75rem; font-size:.76rem; border-bottom:1px solid #f1f5f9; }
+.assess-table tr:hover td { background:#f8fafc; }
+
+/* Status styles */
+.as-completed { background:#d1fae5; color:#065f46; padding:.15rem .45rem; border-radius:4px; font-size:.67rem; font-weight:700; }
+.as-progress   { background:#dbeafe; color:#1e40af; padding:.15rem .45rem; border-radius:4px; font-size:.67rem; font-weight:700; }
+.as-scheduled  { background:#ede9fe; color:#4c1d95; padding:.15rem .45rem; border-radius:4px; font-size:.67rem; font-weight:700; }
+.as-draft      { background:#f1f5f9; color:#475569; padding:.15rem .45rem; border-radius:4px; font-size:.67rem; font-weight:700; }
+
+/* Quick Actions Cards */
+.assess-action-card {
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  padding:.65rem .45rem; background:#f8fafc; border:1px solid var(--border);
+  border-radius:8px; cursor:pointer; transition:.15s; text-align:center;
+}
+.assess-action-card:hover { background:#eff6ff; border-color:#bfdbfe; transform:translateY(-1px); }
+
+/* Buttons */
+.btn-create-assess { background:#6D28D9; color:#fff; border:none; border-radius:8px; padding:.42rem .9rem; font-size:.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; gap:.35rem; white-space:nowrap; }
+.btn-create-assess:hover { background:#5b21b6; }

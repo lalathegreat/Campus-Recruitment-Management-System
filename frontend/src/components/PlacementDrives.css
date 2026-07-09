@@ -1,0 +1,106 @@
+/* ── Placement Drives Dashboard styles ────────────────────── */
+
+/* Drives Table */
+.drives-table { width:100%; border-collapse:collapse; }
+.drives-table th {
+  background:#f8fafc; padding:.55rem .8rem; text-align:left;
+  font-size:.7rem; font-weight:700; color:var(--text-muted);
+  text-transform:uppercase; letter-spacing:.05em;
+  border-bottom:1px solid var(--border); white-space:nowrap;
+  position:sticky; top:0; z-index:1; cursor:pointer; user-select:none;
+}
+.drives-table th:hover { background:#f1f5f9; color:#2563EB; }
+.drives-table td {
+  padding:.5rem .8rem; font-size:.78rem;
+  color:var(--text-main); border-bottom:1px solid #f1f5f9; vertical-align:middle; white-space:nowrap;
+}
+.drives-table tr:hover td { background:#f8fafc; }
+
+/* Drive status badges */
+.ds-upcoming  { background:#dbeafe; color:#1e40af; padding:.18rem .55rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+.ds-ongoing   { background:#fef3c7; color:#92400e; padding:.18rem .55rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+.ds-completed { background:#d1fae5; color:#065f46; padding:.18rem .55rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+.ds-cancelled { background:#fee2e2; color:#991b1b; padding:.18rem .55rem; border-radius:20px; font-size:.67rem; font-weight:700; }
+
+/* Timeline */
+.timeline-track {
+  display:flex; align-items:flex-start; gap:0; position:relative;
+  padding:1rem 0;
+}
+.timeline-step { flex:1; display:flex; flex-direction:column; align-items:center; position:relative; }
+.timeline-step::before {
+  content:''; position:absolute; top:14px; left:50%; right:-50%;
+  height:2px; background:#e2e8f0; z-index:0;
+}
+.timeline-step:last-child::before { display:none; }
+.timeline-step.done::before  { background:#10B981; }
+.timeline-step.active::before { background:linear-gradient(to right, #10B981, #e2e8f0); }
+.timeline-circle {
+  width:28px; height:28px; border-radius:50%; border:2px solid #e2e8f0;
+  background:#fff; display:flex; align-items:center; justify-content:center;
+  font-size:.7rem; font-weight:700; z-index:1; position:relative; transition:.2s;
+}
+.timeline-step.done   .timeline-circle { background:#10B981; border-color:#10B981; color:#fff; }
+.timeline-step.active .timeline-circle { background:#2563EB; border-color:#2563EB; color:#fff; box-shadow:0 0 0 3px rgba(37,99,235,.2); }
+.timeline-label { font-size:.65rem; font-weight:600; color:var(--text-muted); margin-top:.45rem; text-align:center; }
+.timeline-date  { font-size:.62rem; color:var(--text-muted); margin-top:.15rem; text-align:center; }
+
+/* Branch/progress bars */
+.prog-bar-item { display:flex; align-items:center; gap:.6rem; margin-bottom:.7rem; }
+.prog-bar-label { font-size:.76rem; font-weight:600; width:88px; flex-shrink:0; }
+.prog-bar-track { flex:1; height:7px; background:#e2e8f0; border-radius:4px; overflow:hidden; }
+.prog-bar-fill  { height:100%; border-radius:4px; transition:width .8s cubic-bezier(.4,0,.2,1); }
+.prog-bar-val   { font-size:.72rem; font-weight:700; color:var(--text-muted); width:70px; text-align:right; flex-shrink:0; }
+
+/* Company hiring card */
+.co-hire-card {
+  background:#fff; border:1px solid var(--border); border-radius:10px; padding:.8rem;
+  box-shadow:var(--shadow-sm); cursor:pointer; transition:transform .15s, box-shadow .15s;
+  display:flex; flex-direction:column; gap:.35rem;
+}
+.co-hire-card:hover { transform:translateY(-2px); box-shadow:var(--shadow-md); }
+
+/* Activity timeline */
+.act-item { display:flex; align-items:flex-start; gap:.65rem; padding:.5rem 0; border-bottom:1px solid #f1f5f9; }
+.act-item:last-child { border-bottom:none; }
+.act-dot { width:8px; height:8px; border-radius:50%; margin-top:.3rem; flex-shrink:0; }
+
+/* Upcoming schedule card */
+.sched-card {
+  background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:.85rem;
+  cursor:pointer; transition:.15s;
+}
+.sched-card:hover { background:#eff6ff; border-color:#bfdbfe; }
+
+/* AI insight row */
+.ai-dr-row { display:flex; align-items:flex-start; gap:.6rem; padding:.52rem 0; border-bottom:1px solid #f1f5f9; }
+.ai-dr-row:last-child { border-bottom:none; }
+
+/* Buttons */
+.btn-create-drive { background:#2563EB; color:#fff; border:none; border-radius:8px; padding:.42rem .9rem; font-size:.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; gap:.35rem; white-space:nowrap; }
+.btn-create-drive:hover { background:#1d4ed8; }
+.btn-export-drive { background:#fff; border:1px solid var(--border); border-radius:8px; padding:.42rem .85rem; font-size:.8rem; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:.35rem; white-space:nowrap; }
+.btn-export-drive:hover { background:#f8fafc; }
+.btn-view-drive { background:#2563EB; color:#fff; border:none; border-radius:6px; padding:.22rem .65rem; font-size:.68rem; font-weight:700; cursor:pointer; }
+.btn-view-drive:hover { background:#1d4ed8; }
+
+/* Table filter bar */
+.drives-filter-bar { display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
+.drives-filter-select {
+  padding:.3rem .6rem; border:1px solid var(--border); border-radius:6px;
+  font-size:.75rem; font-weight:600; background:#fff; cursor:pointer; outline:none;
+}
+
+/* Calendar (reuse base) */
+.dc-grid  { display:grid; grid-template-columns:repeat(7,1fr); gap:1px; }
+.dc-hd    { font-size:.62rem; font-weight:700; color:var(--text-muted); text-align:center; padding:.2rem 0; }
+.dc-cell  {
+  aspect-ratio:1; display:flex; align-items:center; justify-content:center;
+  font-size:.7rem; border-radius:4px; cursor:pointer; position:relative; transition:.15s;
+}
+.dc-cell:hover { background:#f1f5f9; }
+.dc-cell.today { background:#2563EB; color:#fff; border-radius:50%; font-weight:700; }
+.dc-cell.drive-date   { background:#dbeafe; color:#1e40af; border-radius:50%; font-weight:700; }
+.dc-cell.assess-date  { background:#fef3c7; color:#92400e; border-radius:50%; font-weight:700; }
+.dc-cell.offer-date   { background:#d1fae5; color:#065f46; border-radius:50%; font-weight:700; }
+.dc-cell.other-month  { color:#d1d5db; }

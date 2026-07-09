@@ -1,0 +1,64 @@
+/* ── Skill Tracker Dashboard styles ──────────────────────── */
+
+.skill-tracker-grid {
+  display: grid;
+  grid-template-columns: 5.5fr 3.5fr 3fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.skill-tracker-four-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Skills Table */
+.skills-table { width:100%; border-collapse:collapse; }
+.skills-table th {
+  background:#f8fafc; padding:.55rem .85rem; text-align:left;
+  font-size:.7rem; font-weight:700; color:var(--text-muted);
+  text-transform:uppercase; border-bottom:1px solid var(--border);
+}
+.skills-table td { padding:.48rem .85rem; font-size:.78rem; border-bottom:1px solid #f1f5f9; vertical-align:middle; }
+.skills-table tr:hover td { background:#f8fafc; }
+
+/* Proficiency Color Badges */
+.prof-badge { font-weight:700; font-size:.74rem; }
+.prof-high { color:#10B981; }
+.prof-medium { color:#2563EB; }
+.prof-low { color:#F59E0B; }
+
+/* Timeline roadmap */
+.roadmap-wrap { display:flex; flex-direction:column; gap:.75rem; margin-top:.5rem; }
+.roadmap-step { display:flex; align-items:center; justify-content:space-between; font-size:.76rem; }
+.roadmap-step-left { display:flex; alignItems:center; gap:.5rem; }
+.roadmap-indicator { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+.roadmap-status-pill { font-size:.65rem; font-weight:700; padding:.15rem .45rem; border-radius:4px; }
+.rm-completed { background:#d1fae5; color:#065f46; }
+.rm-progress   { background:#dbeafe; color:#1e40af; }
+.rm-upcoming   { background:#f1f5f9; color:#64748b; }
+
+/* Assessment Row */
+.as-row { display:flex; align-items:center; justify-content:space-between; padding:.52rem 0; border-bottom:1px solid #f1f5f9; font-size:.76rem; }
+.as-row:last-child { border-bottom:none; }
+
+/* Cert Card */
+.cert-dl-card { display:flex; align-items:center; justify-content:space-between; padding:.52rem 0; border-bottom:1px solid #f1f5f9; font-size:.76rem; }
+.cert-dl-card:last-child { border-bottom:none; }
+
+/* Recommendation Item */
+.rec-learning-row { display:flex; align-items:center; justify-content:space-between; padding:.52rem 0; border-bottom:1px solid #f1f5f9; font-size:.76rem; }
+.rec-learning-row:last-child { border-bottom:none; }
+.rec-tag-pill { font-size:.63rem; font-weight:700; padding:.12rem .4rem; border-radius:4px; }
+.tag-demand { background:#fee2e2; color:#991b1b; }
+.tag-trend  { background:#ede9fe; color:#4c1d95; }
+.tag-recom  { background:#d1fae5; color:#065f46; }
+.tag-popular { background:#dbeafe; color:#1e40af; }
+
+/* Skill add button */
+.btn-add-skill { background:#6D28D9; color:#fff; border:none; border-radius:8px; padding:.42rem .9rem; font-size:.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; gap:.35rem; white-space:nowrap; }
+.btn-add-skill:hover { background:#5b21b6; }
+.btn-export-report { background:#fff; border:1px solid var(--border); border-radius:8px; padding:.42rem .85rem; font-size:.8rem; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:.35rem; white-space:nowrap; }
+.btn-export-report:hover { background:#f8fafc; }

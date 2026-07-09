@@ -1,0 +1,46 @@
+/* ── Offer Letters Dashboard styles ──────────────────────── */
+
+.offers-grid-three-col {
+  display: grid;
+  grid-template-columns: 4.2fr 4.2fr 3.6fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.offers-grid-two-col {
+  display: grid;
+  grid-template-columns: 8fr 4fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.offers-grid-four-col {
+  display: grid;
+  grid-template-columns: 3fr 3fr 3fr 3fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Table tabs */
+.table-tab-bar { display: flex; gap: 0.5rem; margin-bottom: 0.85rem; }
+.table-tab-btn {
+  background: #f1f5f9; border: none; border-radius: 6px;
+  padding: 0.35rem 0.75rem; font-size: 0.73rem; font-weight: 700;
+  color: var(--text-muted); cursor: pointer; transition: 0.15s;
+}
+.table-tab-btn.active {
+  background: #6D28D9; color: #fff;
+}
+
+/* Expiry tags */
+.tag-days-left { background: #fee2e2; color: #ef4444; font-size: 0.67rem; font-weight: 700; padding: 0.12rem 0.4rem; border-radius: 4px; }
+.tag-days-today { background: #fef3c7; color: #d97706; font-size: 0.67rem; font-weight: 700; padding: 0.12rem 0.4rem; border-radius: 4px; }
+.tag-days-exp { background: #f1f5f9; color: #475569; font-size: 0.67rem; font-weight: 700; padding: 0.12rem 0.4rem; border-radius: 4px; }
+
+/* Summary row */
+.sum-meta-row { display: flex; align-items: center; justify-content: space-between; padding: 0.52rem 0; border-bottom: 1px solid #f1f5f9; font-size: 0.76rem; }
+.sum-meta-row:last-child { border-bottom: none; }
+
+/* Buttons */
+.btn-create-offer { background: #6D28D9; color: #fff; border: none; border-radius: 8px; padding: 0.42rem 0.9rem; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+.btn-create-offer:hover { background: #5b21b6; }

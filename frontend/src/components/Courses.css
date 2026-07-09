@@ -1,0 +1,64 @@
+/* ── Courses Dashboard styles ────────────────────────────── */
+
+.courses-grid-three-col {
+  display: grid;
+  grid-template-columns: 4.5fr 3fr 2.5fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.courses-grid-three-col-equal {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Rank lists */
+.rank-course-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.52rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.rank-course-row:last-child { border-bottom: none; }
+.rank-course-num { font-size: 0.82rem; font-weight: 800; width: 18px; color: var(--text-muted); }
+.rank-course-thumb { width: 28px; height: 28px; border-radius: 6px; background: #eff6ff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+
+/* Popular Course Cards list */
+.pop-course-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.62rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.pop-course-row:last-child { border-bottom: none; }
+
+/* Calendar lists */
+.cal-class-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.62rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.cal-class-row:last-child { border-bottom: none; }
+.cal-icon-wrap { width: 28px; height: 28px; border-radius: 6px; background: #f8fafc; display: flex; align-items: center; justify-content: center; color: var(--text-muted); }
+.status-tag-live { background: #fee2e2; color: #ef4444; font-size: 0.62rem; font-weight: 700; padding: 0.12rem 0.4rem; border-radius: 4px; }
+.status-tag-up   { background: #eff6ff; color: #2563eb; font-size: 0.62rem; font-weight: 700; padding: 0.12rem 0.4rem; border-radius: 4px; }
+
+/* Instructor Table */
+.instructors-table { width: 100%; border-collapse: collapse; }
+.instructors-table th {
+  background: #f8fafc; padding: 0.52rem 0.75rem; text-align: left;
+  font-size: 0.67rem; font-weight: 700; color: var(--text-muted);
+  text-transform: uppercase; border-bottom: 1px solid var(--border);
+}
+.instructors-table td { padding: 0.45rem 0.75rem; font-size: 0.76rem; border-bottom: 1px solid #f1f5f9; }
+.instructors-table tr:hover td { background: #f8fafc; }
+
+/* Buttons */
+.btn-create-course { background: #6D28D9; color: #fff; border: none; border-radius: 8px; padding: 0.42rem 0.9rem; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+.btn-create-course:hover { background: #5b21b6; }
