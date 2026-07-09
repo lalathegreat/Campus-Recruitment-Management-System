@@ -1,147 +1,346 @@
-<<<<<<< HEAD
-# TalentBridge AI - AI Placement & Recruitment Platform
+# 🚀 TalentBridge AI
 
-TalentBridge AI is a college placement and recruitment system that connects students, recruiters, company HR representatives, and placement officers. It features resume ATS analysis, skill gap tracking, and automated interview feedback synthesis.
+<p align="center">
 
----
+### Enterprise AI-Powered Campus Recruitment & Placement Management Platform
 
-## Technical Stack
+An end-to-end Placement & Recruitment Management System built using **React.js, Node.js, Express.js, and MySQL**, integrating AI-powered resume analysis, skill tracking, recruitment automation, analytics, and intelligent hiring workflows.
 
-- **Frontend**: React.js SPA (Vite), Chart.js (custom canvas wrappers), Vanilla CSS styling tokens.
-- **Backend**: Node.js, Express.js.
-- **Database**: MySQL (Highly normalized up to 3NF, ~30 tables, triggers, views, transactions, stored procedures, indexing).
-- **Authentication**: JWT (JSON Web Tokens).
-- **File Upload**: Multer (secure PDF parser routing).
-- **AI Integrations**: Gemini AI SDK with local rule-based heuristics fallback.
+</p>
 
 ---
 
-## Repository Structure
+## 📌 Overview
 
-```
-├── backend/
-│   ├── config/             # DB connection pool configuration
-│   ├── controllers/        # MVC Business logic controllers (Auth, Student, TPO, Recruiter, Admin)
-│   ├── db/                 # SQL schemas and mock data seeding scripts
-│   ├── middleware/         # Token validations, role guards, file upload filters, error handlers
-│   ├── routes/             # REST endpoint route configurations
-│   ├── uploads/            # PDFs file storage directory (resumes, certs, docs)
-│   ├── utils/              # AI Gemini integration and parsing heuristics
-│   ├── .env                # App configuration variables
-│   ├── server.js           # Express main server engine
-│   └── test_db.js          # DB integrity checks script
+TalentBridge AI is a comprehensive enterprise platform designed to streamline the complete campus recruitment process for students, placement officers, recruiters, HR teams, administrators, and alumni.
+
+The platform digitizes every stage of the placement lifecycle—from student registration and resume screening to placement drives, interviews, offer letters, analytics, AI recommendations, and final hiring decisions.
+
+---
+
+# ✨ Features
+
+### 🎓 Student Portal
+
+- Student Dashboard
+- Complete Student Profile
+- Resume Management
+- Skills Tracker
+- Courses
+- Assessments
+- Applications
+- Placement Journey
+- Bookmarks
+- AI Career Guidance
+
+---
+
+### 🏫 Placement Officer Portal
+
+- Executive Dashboard
+- Student Management
+- Company Management
+- Placement Drives
+- Resume Analyzer
+- Analytics Dashboard
+- Reports
+- Messages
+- Notifications
+- Settings
+
+---
+
+### 🏢 Recruiter Portal
+
+- Recruiter Dashboard
+- Job Openings
+- Candidate Search
+- Resume Review
+- Interview Scheduling
+- Offer Letters
+- Hiring Analytics
+
+---
+
+### 👨‍💼 Company Portal
+
+- Company Dashboard
+- Job Posting
+- Candidate Management
+- Recruitment Pipeline
+- Reports
+- Analytics
+
+---
+
+### ⚙️ Admin Portal
+
+- Admin Dashboard
+- User Management
+- Recruiter Management
+- Company Management
+- Placement Drives
+- Audit Logs
+- System Monitoring
+- Reports
+- Notifications
+
+---
+
+### 🎓 Alumni Portal
+
+- Alumni Directory
+- Mentorship
+- Job Referrals
+- Alumni Stories
+- Events
+- Contributions
+
+---
+
+# 🤖 AI Features
+
+- AI Resume Analyzer
+- ATS Resume Scoring
+- Resume Parsing
+- Skill Gap Detection
+- AI Job Matching
+- Career Prediction
+- AI Placement Insights
+- Interview Question Generator
+- AI Report Generator
+- AI Assistant Chat
+- Smart Candidate Ranking
+- Hiring Recommendations
+
+---
+
+# 📊 Dashboards Included
+
+- Executive Dashboard
+- Student Dashboard
+- Company Dashboard
+- Recruiter Dashboard
+- Admin Dashboard
+- Analytics Dashboard
+- Reports Dashboard
+- Placement Drives Dashboard
+- AI Resume Analyzer
+- Skill Tracker
+- Courses Dashboard
+- Assessment Dashboard
+- Offer Letters Dashboard
+- Messages Dashboard
+- Notifications Dashboard
+- Bookmarks Dashboard
+- Alumni Dashboard
+- AI Assistant Dashboard
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- React.js
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Router
+- Axios
+- Chart.js
+
+---
+
+## Backend
+
+- Node.js
+- Express.js
+- REST APIs
+- JWT Authentication
+- Socket.io
+- Multer
+- Cloudinary
+
+---
+
+## Database
+
+- MySQL
+- Relational Database Design
+- Foreign Keys
+- Transactions
+- Indexing
+- Normalized Schema
+
+---
+
+# 🔐 Security
+
+- JWT Authentication
+- Role-Based Access Control (RBAC)
+- Protected Routes
+- Password Encryption
+- Secure REST APIs
+- File Upload Validation
+
+---
+
+# 📈 Enterprise Features
+
+- Interactive Dashboards
+- Real-Time Charts
+- Search & Filters
+- Pagination
+- Export Reports
+- Notifications
+- Messaging System
+- AI Recommendations
+- Role Management
+- Dynamic Forms
+- File Uploads
+- Analytics
+- Data Visualization
+
+---
+
+# 📁 Project Structure
+
+```text
+TalentBridge-AI/
 │
-└── frontend/
-    ├── src/
-    │   ├── components/     # Shared Layout sidebar and navigation bars
-    │   ├── context/        # Global Auth and APIs state provider
-    │   ├── pages/          # Login, Register, Landing, Dashboards (Student, Recruiter, TPO, Admin)
-    │   ├── App.jsx         # Routing grid
-    │   ├── index.css       # Clean styling systems (variables, glassmorphic shapes, responsive tables)
-    │   └── main.jsx        # SPA DOM bootstrapper
-    └── package.json
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── assets/
+│   │   ├── context/
+│   │   ├── services/
+│   │   └── App.jsx
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── uploads/
+│   ├── database/
+│   ├── server.js
+│   └── package.json
+│
+└── README.md
 ```
 
 ---
 
-## Database Architecture (MySQL 3NF)
+# ⚙️ Installation
 
-The database matches standard 3NF schemas across **31 tables**. It supports transactional stored procedures, performance indexes, analytical reports, and audit logs.
+## Clone Repository
 
-### Analytical Features
-1. **Views**: 
-   - `view_student_performance`: aggregates average marks, total applications, and selected offer counts.
-   - `view_job_statistics`: parses total applicants and selection ratios per opening.
-2. **Triggers**: 
-   - Automatically writes change histories to `audit_logs` table upon application status or user role updates.
-3. **Stored Procedures**: 
-   - `sp_register_student_transaction`: commits student registration in a single ACID transaction.
-   - `sp_update_application_status`: updates state, generates in-app notifications, and flags student placement status.
-4. **Indexes**: 
-   - Speed up sorting on `students(cgpa)`, `jobs(salary_package)`, and application joins.
+```bash
+git clone https://github.com/lalathegreat/Campus-Recruitment-Management-System.git
+```
 
 ---
 
-## AI Capability Strategy
+## Frontend Setup
 
-The system utilizes a dual-engine architecture in `backend/utils/aiEngine.js`:
-1. **Gemini API Integration**: Uses `gemini-1.5-flash` models to analyze uploaded resume syntax, score ATS, and synthesize behavioral/technical interview notes.
-2. **Rule-Based Heuristic Parser Fallback**: Runs keyword comparison, skill match overlap, and mark-based metrics to score resume files and outline deficient skill gaps if no Gemini Key is supplied in `.env`.
-
----
-
-## Getting Started
-
-### Prerequisites
-- Node.js (v18+)
-- MySQL Server (v8.0+)
-
-### Database Setup
-1. Open your MySQL client and create the schema:
-   ```sql
-   CREATE DATABASE talentbridge_db;
-   ```
-2. Import the database schema:
-   ```bash
-   mysql -u root -p talentbridge_db < backend/db/schema.sql
-   ```
-3. Load the seed dataset:
-   ```bash
-   mysql -u root -p talentbridge_db < backend/db/seed.sql
-   ```
-
-### Backend Installation
-1. Navigate to the backend directory:
-   ```bash
-   cd backend
-   ```
-2. Install Node dependencies:
-   ```bash
-   npm install
-   ```
-3. Configure your variables inside `.env`:
-   ```env
-   PORT=5000
-   DB_HOST=127.0.0.1
-   DB_USER=root
-   DB_PASSWORD=yourpassword
-   DB_NAME=talentbridge_db
-   JWT_SECRET=supersecretjwtkeytalentbridge
-   GEMINI_API_KEY=your_gemini_key_here
-   ```
-4. Run db connectivity check:
-   ```bash
-   node test_db.js
-   ```
-5. Start backend:
-   ```bash
-   npm run start
-   ```
-
-### Frontend Installation
-1. Navigate to the frontend directory:
-   ```bash
-   cd ../frontend
-   ```
-2. Install packages:
-   ```bash
-   npm install
-   ```
-3. Boot the development client:
-   ```bash
-   npm run dev
-   ```
-4. Access the portal at `http://localhost:5173`.
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
 ---
 
-## User Test Credentials (Seed Data)
-- **Admin**: `admin@talentbridge.com` | `password123`
-- **Placement Officer (TPO)**: `tpo@talentbridge.com` | `password123`
-- **Company HR (Google)**: `hr@google.com` | `password123`
-- **Recruiter (Microsoft)**: `recruiter@microsoft.com` | `password123`
-- **Student (John Doe)**: `john.doe@talentbridge.com` | `password123`
-=======
-# Campus-Recruitment-Management-System
-An enterprise AI-powered Placement &amp; Recruitment Platform built with React.js, Node.js, Express.js, and MySQL featuring student management, company recruitment, job openings, interviews, analytics, AI resume analysis, and intelligent hiring insights.
->>>>>>> bb3ecefd460888ec3259c47adf059c0d7e914c2d
+## Backend Setup
+
+```bash
+cd backend
+npm install
+npm start
+```
+
+---
+
+## Database
+
+Create a MySQL database and configure your environment variables.
+
+Example:
+
+```env
+PORT=5000
+
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_password
+DB_NAME=talentbridge
+
+JWT_SECRET=your_jwt_secret
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+```
+
+---
+
+# 📸 Platform Modules
+
+- Dashboard
+- Students
+- Companies
+- Recruiters
+- Job Openings
+- Applications
+- Interviews
+- Placement Drives
+- Resume Analyzer
+- Skill Tracker
+- Courses
+- Assessments
+- Offer Letters
+- Reports
+- Analytics
+- Messages
+- Notifications
+- Alumni
+- AI Assistant
+- Settings
+
+---
+
+# 🚀 Future Enhancements
+
+- AI Mock Interviews
+- Video Interview Platform
+- Resume Builder
+- Calendar Integration
+- Email Automation
+- WhatsApp Notifications
+- Mobile Application
+- AI Hiring Predictions
+- OCR Resume Parsing
+- AI Talent Recommendations
+
+---
+
+# 👨‍💻 Developed By
+
+**Lalatendu Bal**
+
+GitHub: https://github.com/lalathegreat
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+## ⭐ If you found this project useful, please consider giving it a Star!
